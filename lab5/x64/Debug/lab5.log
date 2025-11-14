@@ -1,0 +1,6 @@
+﻿  lab5.cpp
+C:\Users\mishc\source\repos\lab5\lab5\lab5.cpp(1,10): warning C4651: параметр "/D__CLR_VER=40809310" указан для предкомпилированного заголовка, но не для текущей компиляции
+  (компиляция исходного файла "/lab5.cpp")
+  
+  AssemblyInfo.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  lab5.vcxproj -> C:\Users\mishc\source\repos\lab5\x64\Debug\lab5.exe
